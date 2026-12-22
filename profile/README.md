@@ -16,31 +16,60 @@
 
 ## Nstdata MCP
 
-Connect your AI assistant to Nstdata Crawl to read pages as Markdown or collect content from a website.
+Ask your agent to read a page as Markdown or crawl a documentation site with source links.
 
-**Paste this prompt into your agent** (Codex, Cursor, or Claude Code).
+**Hosted MCP** · Choose your agent to open its setup guide.
+
+<p align="center">
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server#codex"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/codex.png" width="152" alt="Codex"></a>
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server#claude-code"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/claude-code.png" width="152" alt="Claude Code"></a>
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server#cursor"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/cursor.png" width="152" alt="Cursor"></a>
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/vscode-crawl.md#github-copilot"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/github-copilot.png" width="152" alt="GitHub Copilot"></a>
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/vscode-crawl.md#cline"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/cline.png" width="152" alt="Cline"></a>
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/openclaw.md"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/openclaw.png" width="152" alt="OpenClaw"></a>
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server#hermes-agent"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/hermes-agent.png" width="152" alt="Hermes Agent"></a>
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity.md"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/antigravity.png" width="152" alt="Google Antigravity"></a>
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/grok-bot.md"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/grok-bot.png" width="152" alt="Grok Bot"></a>
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/muse.md"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/muse.png" width="152" alt="Muse"></a>
+</p>
+
+For [Claude on the web or desktop](https://github.com/nstdata-ai/nstdata-mcp-server#2-choose-your-client), add `https://mcp.nstdata.io/crawl` as a custom connector.
+
+**Local MCP** · Set up these clients with a Nstdata Crawl API key.
+
+<p align="center">
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#gemini-cli-extension"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/gemini-cli.png" width="152" alt="Gemini CLI"></a>
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#opencode"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/opencode.png" width="152" alt="OpenCode"></a>
+<a href="https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#client-setup"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/windsurf.png" width="152" alt="Windsurf"></a>
+</p>
+
+### Quick start
+
+Paste this into Codex, Cursor, or Claude Code to connect to hosted Crawl.
 
 ```text
 Connect Nstdata Crawl MCP in this client using the instructions at https://raw.githubusercontent.com/nstdata-ai/nstdata-skills/main/nstdata-mcp-onboarding/SKILL.md
 ```
 
-When your client opens Nstdata in the browser, sign in, confirm the billing workspace, and authorize the connection. [Client setup guide](https://github.com/nstdata-ai/nstdata-mcp-server#2-choose-your-client)
+Sign in when your browser opens, confirm the billing workspace, and authorize the connection. Then try this request in your agent.
 
-For hosted Crawl, follow the setup guide for [Google Antigravity](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity.md), [OpenClaw](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/openclaw.md), or [Hermes Agent](https://github.com/nstdata-ai/nstdata-mcp-server#hermes-agent). For Gemini CLI, install the [local Crawl extension](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#gemini-cli-extension).
+> Read https://example.com/ with Nstdata and return the title, source URL, and main text as Markdown.
 
-**Try it in your assistant**
+For dynamic pages, ask your agent to render JavaScript on the first request. For HTTP/HTTPS proxy tools, [run the MCP server locally](https://github.com/nstdata-ai/nstdata-mcp-server#run-locally).
 
-> Use Nstdata to read https://example.com/ and return the page title, source URL, and main text as Markdown.
+## Workflow integrations
 
-For a page that loads content with JavaScript, ask the agent to enable rendering on the first scrape and wait for the content you need.
+<p align="center">
+<a href="https://n8n.io/integrations/nstdata-crawl/"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/n8n.png" width="317" alt="n8n — verified Nstdata Crawl node"></a>
+<a href="https://marketplace.dify.ai/plugins/nstdata-dev/nstdata-crawl"><img src="https://raw.githubusercontent.com/nstdata-ai/.github/main/profile/assets/dify.png" width="317" alt="Dify — Nstdata Crawl plugin on Dify Marketplace"></a>
+</p>
 
-**For HTTP/HTTPS proxy tools**, run the local MCP server to check a configured proxy or fetch a page through it. [Local setup](https://github.com/nstdata-ai/nstdata-mcp-server#run-locally) · [MCP repository](https://github.com/nstdata-ai/nstdata-mcp-server)
+- **n8n** · Check pricing pages and record changes in Google Sheets. [Import the price monitoring workflow](https://github.com/nstdata-ai/n8n-nodes-nstdata/blob/main/docs/workflows/competitor-price-monitoring/README.md)
+- **Dify** · Find public tenders and check deadlines against the original notices. [Try the tender workflows](https://github.com/nstdata-ai/dify-plugin-nstdata-crawl/blob/main/docs/european-tenders.en.md)
 
 ## Build with your stack
 
 - **Crawl SDKs** · Fetch web content from [Python](https://github.com/nstdata-ai/crawl-py), [Node.js](https://github.com/nstdata-ai/crawl-node), or [Go](https://github.com/nstdata-ai/crawl-go).
-- **n8n Cloud and self-hosted n8n** · Search the node picker for **Nstdata Crawl**. The verified node reads one URL per input item and passes Markdown, HTML, or links to the next step. [n8n directory](https://n8n.io/integrations/nstdata-crawl/) · [Daily coffee digest example](https://github.com/nstdata-ai/n8n-nodes-nstdata#example-workflow--daily-coffee-digest)
-- **Dify** · Add Nstdata Crawl to a workflow to turn a page into a source-linked knowledge document or extract a product quote with its supporting text. [Dify Marketplace](https://marketplace.dify.ai/plugins/nstdata-dev/nstdata-crawl) · [Plugin and workflow templates](https://github.com/nstdata-ai/dify-plugin-nstdata-crawl)
 - **Agent skills** · Choose from 17 individually installable workflows. Export a documentation section with its source URLs, compare regional prices, or audit a site's titles and links. [Browse the skill catalog](https://github.com/nstdata-ai/nstdata-skills#workflow-catalog)
 
 ## Example workflows
